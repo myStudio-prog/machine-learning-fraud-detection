@@ -1,0 +1,7 @@
+{
+    "model": "Random Forest",
+    "threshold": 0.8,
+    "training_period": "Steps 1\u2013260",
+    "validation_period": "Steps 261\u2013323",
+    "holdout_period": "Steps 324\u2013743"
+}
